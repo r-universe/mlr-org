@@ -25,7 +25,7 @@
 [submodule "mlr3automl"]
 	path = mlr3automl
 	url = https://github.com/mlr-org/mlr3automl
-	branch = *release
+	branch = v0.1.0
 [submodule "mlr3batchmark"]
 	path = mlr3batchmark
 	url = https://github.com/mlr-org/mlr3batchmark
