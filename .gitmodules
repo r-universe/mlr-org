@@ -25,6 +25,7 @@
 [submodule "mlr3automl"]
 	path = mlr3automl
 	url = https://github.com/mlr-org/mlr3automl
+	branch = *release
 [submodule "mlr3batchmark"]
 	path = mlr3batchmark
 	url = https://github.com/mlr-org/mlr3batchmark
@@ -72,6 +73,7 @@
 [submodule "mlr3hf"]
 	path = mlr3hf
 	url = https://github.com/mlr-org/mlr3hf
+	branch = main
 [submodule "mlr3hyperband"]
 	path = mlr3hyperband
 	url = https://github.com/mlr-org/mlr3hyperband

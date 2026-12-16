@@ -122,5 +122,9 @@
   {
     "package": "mlr3forecast",
     "releasetag": true
+  },
+  {
+    "package": "mlr3automl",
+    "releasetag": true
   }
 ]
